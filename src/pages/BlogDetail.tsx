@@ -16,7 +16,7 @@ export default function BlogList() {
   if (isError || !data)
     return <p className="text-center mt-20">Error loading blogs</p>;
 
-  // Default featured = first blog
+  // 1st blog
   const featured = selectedBlog || data[0];
   const latest = data.filter((b) => b.id !== featured.id);
 
@@ -34,10 +34,10 @@ export default function BlogList() {
           </p>
         </div>
 
-        {/* GRID */}
+        
         <div className="grid grid-cols-12 gap-8">
 
-          {/* LEFT — LATEST ARTICLES */}
+          {/* LEFT Col*/}
           <aside className="col-span-4 space-y-4">
             <h2 className="font-semibold text-gray-800 mb-2">
               Latest Articles
@@ -69,7 +69,7 @@ export default function BlogList() {
             ))}
           </aside>
 
-          {/* RIGHT — FEATURED ARTICLE */}
+          {/* RIGHT Col */}
           <section className="col-span-8">
             <div className="bg-white rounded-2xl overflow-hidden border shadow-sm">
               <img

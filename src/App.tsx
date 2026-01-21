@@ -13,7 +13,7 @@ export default function App() {
         <Route path="/" element={<BlogList />} />
         <Route path="/blog/:id" element={<BlogDetail />} />
         <Route path="/create-blog" element={<CreateBlog />} />
-
+        
       </Routes>
       <Footer />
     </BrowserRouter>
